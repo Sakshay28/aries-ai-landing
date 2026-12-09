@@ -538,7 +538,7 @@ export function GoogleSheetsDashboard() {
                     </div>
 
                     <p className="text-[10px] text-muted-foreground leading-normal">
-                      Aries AI CRM fields are mapped to Google Sheets column headers. If you leave these mappings empty, they default to standard names (e.g. <code>Customer Name</code> for Name, <code>Phone Number</code> for Phone). Map custom fields to custom column names in your spreadsheet as needed.
+                      Fourvia Chat CRM fields are mapped to Google Sheets column headers. If you leave these mappings empty, they default to standard names (e.g. <code>Customer Name</code> for Name, <code>Phone Number</code> for Phone). Map custom fields to custom column names in your spreadsheet as needed.
                     </p>
 
                     <div className="space-y-4 max-h-[500px] overflow-y-auto custom-scrollbar pr-2">

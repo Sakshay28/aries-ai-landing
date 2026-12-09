@@ -31,7 +31,7 @@ export default function PausedScreen({
   const sinceLabel = since
     ? new Date(since).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" })
     : null;
-  const subject = encodeURIComponent(`Restore Aries AI for ${businessName}`);
+  const subject = encodeURIComponent(`Restore Fourvia Chat for ${businessName}`);
 
   return (
     <div className="min-h-dvh flex items-center justify-center bg-background px-4 py-10">
@@ -42,7 +42,7 @@ export default function PausedScreen({
           </div>
           <div className="space-y-2">
             <h1 className="text-xl font-semibold tracking-tight text-balance">
-              Aries AI is paused for {businessName}
+              Fourvia Chat is paused for {businessName}
             </h1>
             <p className="text-sm text-muted-foreground">
               Your subscription payment is overdue. Until it&rsquo;s cleared, customers who message you on WhatsApp get no reply.

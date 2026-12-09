@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Customer Support | Aries AI',
-  description: 'Get help with your Aries AI WhatsApp CRM and automation platform.',
+  title: 'Customer Support | Fourvia Chat',
+  description: 'Get help with your Fourvia Chat WhatsApp CRM and automation platform.',
   robots: { index: true, follow: true },
 };
 
@@ -14,7 +14,7 @@ export default function SupportPage() {
       {/* Nav */}
       <nav style={{ padding: "0 40px", height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", gap: 8 }}>
-          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Aries <span style={{ color: "#25D366" }}>AI</span></span>
+          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Fourvia <span style={{ color: "#25D366" }}>Chat</span></span>
         </Link>
         <Link href="/" style={{ color: "#25D366", fontWeight: 600, textDecoration: "none", fontSize: 14 }}>← Back to Home</Link>
       </nav>
@@ -54,7 +54,7 @@ export default function SupportPage() {
           Before reaching out, we suggest checking the following quick resources available on our platform:
           <ul style={{ paddingLeft: 20, lineHeight: 2, marginTop: 12 }}>
             <li>Browse the <strong>Frequently Asked Questions (FAQs)</strong> section on our landing page for answers to general setup and platform compatibility questions.</li>
-            <li>Once logged into the Aries AI Dashboard, visit the <strong>Help Center</strong> panel for complete step-by-step video tutorials and connection walkthroughs.</li>
+            <li>Once logged into the Fourvia Chat Dashboard, visit the <strong>Help Center</strong> panel for complete step-by-step video tutorials and connection walkthroughs.</li>
           </ul>
         </Section>
       </div>

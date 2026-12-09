@@ -1,8 +1,8 @@
 // ═══════════════════════════════════════════════════════════
-// 🔀 Aries Command hand-off (Instagram content approvals)
+// 🔀 Fourvia Studio hand-off (Instagram content approvals)
 // ═══════════════════════════════════════════════════════════
-// Aries Command (aries-command.vercel.app) sends restaurant owners their
-// Instagram posts for approval FROM the Aries AI platform number. Meta delivers
+// Fourvia Studio (aries-command.vercel.app) sends restaurant owners their
+// Instagram posts for approval FROM the Fourvia Chat platform number. Meta delivers
 // the owners' replies here, so we forward the ones that might be approvals and
 // let Command say which it takes. Claimed messages skip the bot entirely;
 // everything else (reports, questions, staff replies) is handled as before.
@@ -34,7 +34,7 @@ const TIMEOUT_MS = 4000;
 
 const platformPhoneNumberId = () => process.env.PLATFORM_WA_PHONE_NUMBER_ID || DEFAULT_PLATFORM_PHONE_NUMBER_ID;
 
-/** Messages that might belong to Aries Command. */
+/** Messages that might belong to Fourvia Studio. */
 export function commandCandidates(list: ParsedMetaMessage[]): ParsedMetaMessage[] {
   return list.filter((m) => {
     if (m.isStatusUpdate || m.isReaction || m.appPhoneId !== platformPhoneNumberId()) return false;

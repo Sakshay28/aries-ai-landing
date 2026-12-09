@@ -270,7 +270,7 @@ export interface Message {
   reply_to_message_id?: string | null;
   reaction?: string | null;
   // Coexistence: 'whatsapp_app' = the owner sent this from the WhatsApp Business
-  // app on their phone (echo); NULL/'api' = sent via the Cloud API (AriesAI).
+  // app on their phone (echo); NULL/'api' = sent via the Cloud API (Fourvia Chat).
   sent_via?: string | null;
   // True for messages backfilled by the coexistence `history` webhook.
   is_historical?: boolean | null;

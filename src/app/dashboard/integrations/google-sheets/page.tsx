@@ -4,7 +4,7 @@ import { GoogleSheetsDashboard } from './_components/GoogleSheetsDashboard';
 import { FeaturePageGate } from '../../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Google Sheets Integration | Aries AI',
+  title: 'Google Sheets Integration | Fourvia Chat',
   description: 'Manage your real-time CRM spreadsheet synchronization, column mappings, and sync health.',
 };
 

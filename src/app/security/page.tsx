@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: 'Security and Data Protection | Aries AI',
-  description: 'How Aries AI stores client data, isolates it between accounts, controls access, and safeguards the AI assistant.',
+  title: 'Security and Data Protection | Fourvia Chat',
+  description: 'How Fourvia Chat stores client data, isolates it between accounts, controls access, and safeguards the AI assistant.',
   robots: { index: true, follow: true },
 };
 
@@ -12,7 +12,7 @@ export default function SecurityDocumentationPage() {
     <div style={{ fontFamily: "'Inter', sans-serif", background: "#fff", color: "#111", minHeight: "100vh" }}>
       <nav style={{ padding: "0 40px", height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", gap: 8 }}>
-          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Aries <span style={{ color: "#25D366" }}>AI</span></span>
+          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Fourvia <span style={{ color: "#25D366" }}>Chat</span></span>
         </Link>
         <Link href="/" style={{ color: "#25D366", fontWeight: 600, textDecoration: "none", fontSize: 14 }}>&larr; Back to Home</Link>
       </nav>
@@ -102,18 +102,18 @@ export default function SecurityDocumentationPage() {
       <div className="trust-doc">
         <div className="page">
           <header className="masthead">
-            <span className="brand">Aries AI</span>
+            <span className="brand">Fourvia Chat</span>
             <span className="doc-kind">Trust Documentation &middot; Security</span>
           </header>
 
           <h1 className="title">Security and Data Protection Documentation</h1>
-          <p className="dek">How the Aries AI platform stores client data, isolates it between accounts, controls who can access it, and what technical safeguards apply to the AI assistant itself. Maintained as a standing reference for security review, procurement, and compliance purposes.</p>
+          <p className="dek">How the Fourvia Chat platform stores client data, isolates it between accounts, controls who can access it, and what technical safeguards apply to the AI assistant itself. Maintained as a standing reference for security review, procurement, and compliance purposes.</p>
 
           <section className="doc-section">
             <span className="sec-num">01</span>
             <div className="sec-body">
               <h2 className="sec-title">System Architecture and Hosting</h2>
-              <p>Aries AI is a WhatsApp business automation platform. The application runs on Vercel. The primary database runs on Supabase, which itself runs on Amazon Web Services. AI reply generation is performed by Google Cloud&apos;s Vertex AI service. Messages are sent and received through Meta&apos;s WhatsApp Business Platform, the only channel through which a WhatsApp Business API integration can operate.</p>
+              <p>Fourvia Chat is a WhatsApp business automation platform. The application runs on Vercel. The primary database runs on Supabase, which itself runs on Amazon Web Services. AI reply generation is performed by Google Cloud&apos;s Vertex AI service. Messages are sent and received through Meta&apos;s WhatsApp Business Platform, the only channel through which a WhatsApp Business API integration can operate.</p>
               <p>No client data is stored on an individual laptop, personal device, or non-production system at any point in the pipeline.</p>
             </div>
           </section>
@@ -137,7 +137,7 @@ export default function SecurityDocumentationPage() {
             <span className="sec-num">03</span>
             <div className="sec-body">
               <h2 className="sec-title">Subprocessors and Data Location</h2>
-              <p>The following third parties process data on behalf of Aries AI clients, each limited to what is necessary to provide the service described above.</p>
+              <p>The following third parties process data on behalf of Fourvia Chat clients, each limited to what is necessary to provide the service described above.</p>
               <div className="table-wrap">
                 <table className="data-table">
                   <thead><tr><th>Subprocessor</th><th>Purpose</th><th>Data location</th></tr></thead>
@@ -158,7 +158,7 @@ export default function SecurityDocumentationPage() {
             <span className="sec-num">04</span>
             <div className="sec-body">
               <h2 className="sec-title">Multi-Tenant Data Isolation</h2>
-              <p>Aries AI serves many client businesses from a single, shared application. Every database table that holds client data includes a tenant identifier, and every query is scoped to that identifier by Postgres Row Level Security, a database-level access control mechanism rather than a rule enforced only in application code. In practice, isolation between clients holds even if a specific application route contained a bug, because the database itself refuses to return another client&apos;s rows to a session that isn&apos;t authorized for them.</p>
+              <p>Fourvia Chat serves many client businesses from a single, shared application. Every database table that holds client data includes a tenant identifier, and every query is scoped to that identifier by Postgres Row Level Security, a database-level access control mechanism rather than a rule enforced only in application code. In practice, isolation between clients holds even if a specific application route contained a bug, because the database itself refuses to return another client&apos;s rows to a session that isn&apos;t authorized for them.</p>
             </div>
           </section>
 
@@ -193,7 +193,7 @@ export default function SecurityDocumentationPage() {
             <span className="sec-num">07</span>
             <div className="sec-body">
               <h2 className="sec-title">Administrative Access Control</h2>
-              <p>Operating a hosted, multi-tenant platform requires some administrative path that is not subject to the same per-client isolation described above. This is true of any hosted software service and is not unique to Aries AI. What matters is how narrowly that access is held and how visible its use is to the client.</p>
+              <p>Operating a hosted, multi-tenant platform requires some administrative path that is not subject to the same per-client isolation described above. This is true of any hosted software service and is not unique to Fourvia Chat. What matters is how narrowly that access is held and how visible its use is to the client.</p>
               <ul>
                 <li>The administrative credential capable of bypassing per-client isolation is held only in server-side environment configuration. It is never sent to a browser and cannot be extracted by inspecting the website.</li>
                 <li>Exactly one account is flagged as a platform administrator, gated by a server-side check against a specific, fixed email address, not any value a user can influence.</li>
@@ -244,7 +244,7 @@ export default function SecurityDocumentationPage() {
             <span className="sec-num">12</span>
             <div className="sec-body">
               <h2 className="sec-title">Incident Response</h2>
-              <p>In the event of a confirmed unauthorized access to or disclosure of client data, affected clients are notified without undue delay, describing the nature of the incident, the data affected, and the remedial steps taken. The specific notification timeline and process are set out in the Data Processing Agreement between Aries AI and each client.</p>
+              <p>In the event of a confirmed unauthorized access to or disclosure of client data, affected clients are notified without undue delay, describing the nature of the incident, the data affected, and the remedial steps taken. The specific notification timeline and process are set out in the Data Processing Agreement between Fourvia Chat and each client.</p>
             </div>
           </section>
 

@@ -313,7 +313,7 @@ export default function BodyEditor({ state, onChange }: Props) {
                 <div className="absolute left-0 mt-1.5 w-64 bg-card border border-border shadow-2xl rounded-xl p-2 z-50 max-h-[300px] overflow-y-auto custom-scrollbar select-none animate-fade-in">
                   <div className="px-2 py-1 border-b border-border/40 mb-1.5 flex items-center justify-between">
                     <span className="text-[9px] font-bold uppercase tracking-wider text-muted-foreground">Select variable</span>
-                    <span className="text-[8px] bg-primary/10 text-primary px-1 rounded font-bold uppercase">Aries Engine</span>
+                    <span className="text-[8px] bg-primary/10 text-primary px-1 rounded font-bold uppercase">Fourvia Engine</span>
                   </div>
                   {Object.entries(CHIP_GROUPS).map(([groupName, groupChips]) => (
                     <div key={groupName} className="space-y-0.5 mb-2 last:mb-0">

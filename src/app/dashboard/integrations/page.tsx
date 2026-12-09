@@ -4,7 +4,7 @@ import { IntegrationsClient } from './_components/IntegrationsClient';
 import { FeaturePageGate } from '../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Integrations | Aries AI',
+  title: 'Integrations | Fourvia Chat',
   description: 'Connect Shopify, HubSpot, Salesforce, and more to sync your data.',
 };
 

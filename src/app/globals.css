@@ -46,7 +46,7 @@
 }
 
 :root {
-  /* ── Aries AI Dashboard Theme (Light) ── */
+  /* ── Fourvia Chat Dashboard Theme (Light) ── */
   --primary: var(--color-blue-700);
   --primary-foreground: var(--color-blue-50);
   --sidebar-primary: var(--color-blue-600);
@@ -58,7 +58,7 @@
   --chart-5: var(--color-blue-800);
   --radius: 0.65rem;
   
-  /* Premium Light Theme (Aries AI Editorial OS) */
+  /* Premium Light Theme (Fourvia Chat Editorial OS) */
   --background: #F8F8F7;
   --foreground: rgba(20, 20, 20, 0.95);
   --card: rgba(255, 255, 255, 0.72);
@@ -142,13 +142,13 @@
 }
 
 .dark {
-  /* ── Aries AI Dashboard Theme (Dark) ── */
+  /* ── Fourvia Chat Dashboard Theme (Dark) ── */
   --primary: var(--color-blue-700);
   --primary-foreground: var(--color-blue-50);
   --sidebar-primary: var(--color-blue-500);
   --sidebar-primary-foreground: var(--color-blue-50);
   
-  /* Premium Dark Theme (Aries AI Luxury OS) */
+  /* Premium Dark Theme (Fourvia Chat Luxury OS) */
   --background: #030303;
   --foreground: #FFFFFF;
   --card: #0A0A0A;

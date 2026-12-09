@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import LandingPageClient from "./_components/LandingPageClient";
 
 export const metadata: Metadata = {
-  title: "Aries AI - AI-Powered WhatsApp Automation for Indian Businesses",
+  title: "Fourvia Chat - AI-Powered WhatsApp Automation for Indian Businesses",
   description:
     "Automate customer conversations, capture leads, and grow revenue with AI-powered WhatsApp & Instagram bots. Built for Indian businesses. Setup in 10 minutes.",
   alternates: {
     canonical: "https://ariesai.in",
   },
   openGraph: {
-    title: "Aries AI - AI-Powered WhatsApp Automation",
+    title: "Fourvia Chat - AI-Powered WhatsApp Automation",
     description:
       "Turn WhatsApp into your smartest revenue engine. AI-powered conversations that capture leads, follow up, and close deals — 24/7.",
     url: "https://ariesai.in",
-    siteName: "Aries AI",
+    siteName: "Fourvia Chat",
     locale: "en_IN",
     type: "website",
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "Aries AI",
+  name: "Fourvia Chat",
   url: "https://ariesai.in",
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
@@ -37,7 +37,7 @@ const jsonLd = {
   },
   creator: {
     "@type": "Organization",
-    name: "Aries AI",
+    name: "Fourvia Chat",
     url: "https://ariesai.in",
     logo: "https://ariesai.in/logo.png",
     sameAs: [],

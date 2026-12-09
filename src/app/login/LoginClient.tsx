@@ -37,7 +37,7 @@ function AlreadySignedInBanner({
       <h2 style={styles.formTitle}>You&apos;re signed in as {email}</h2>
       <p style={{ fontSize: 14, color: "#475569", marginBottom: 24, lineHeight: 1.6 }}>
         Switching your Google account in another tab doesn&apos;t change this. To use a
-        different Aries AI account, log out first, then sign in again with Google.
+        different Fourvia Chat account, log out first, then sign in again with Google.
       </p>
       <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
         <Link
@@ -105,7 +105,7 @@ function LoginInner({ alreadySignedInEmail }: { alreadySignedInEmail?: string })
     const diagnostics = getEnvDiagnostics();
     if (!diagnostics.isValid) {
       console.warn(
-        `%c⚠️ ARIES AI AUTHENTICATION DIAGNOSTICS:
+        `%c⚠️ FOURVIA CHAT AUTHENTICATION DIAGNOSTICS:
 [ ] Supabase URL loaded: ${diagnostics.supabaseUrlLoaded ? '✅' : '❌'}
 [ ] Anon key loaded: ${diagnostics.anonKeyLoaded ? '✅' : '❌'}
 Please verify your production environment variables in your deployment dashboard.`,
@@ -205,12 +205,12 @@ Please verify your production environment variables in your deployment dashboard
       <aside style={styles.left} className="hidden lg:flex">
         <div style={styles.leftInner}>
           <Link href="/" style={styles.logoWrap}>
-            <img src="/logo.png" alt="Aries AI" style={{ height: 38 }} />
+            <img src="/logo.png" alt="Fourvia Chat" style={{ height: 38 }} />
           </Link>
 
           <div>
             <h1 style={styles.heroTitle}>
-              Welcome back to <span style={{ color: G }}>Aries AI</span>
+              Welcome back to <span style={{ color: G }}>Fourvia Chat</span>
             </h1>
             <p style={styles.heroSub}>
               Your WhatsApp + Voice AI control room. Log in to pick up where you left off.
@@ -233,7 +233,7 @@ Please verify your production environment variables in your deployment dashboard
       {/* ── Mobile-only compact brand header ──────────────────── */}
       <div className="flex items-center px-5 pt-6 pb-1 lg:hidden">
         <Link href="/" style={styles.logoWrap}>
-          <img src="/logo.png" alt="Aries AI" style={{ height: 30 }} />
+          <img src="/logo.png" alt="Fourvia Chat" style={{ height: 30 }} />
         </Link>
       </div>
 
@@ -252,7 +252,7 @@ Please verify your production environment variables in your deployment dashboard
         ) : (
         <div style={styles.formCard}>
           <p style={styles.eyebrow}>Welcome back</p>
-          <h2 style={styles.formTitle}>Log in to Aries AI</h2>
+          <h2 style={styles.formTitle}>Log in to Fourvia Chat</h2>
 
           {/* Google OAuth */}
           <button

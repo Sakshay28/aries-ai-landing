@@ -54,7 +54,7 @@ function SignupInner() {
     const diagnostics = getEnvDiagnostics();
     if (!diagnostics.isValid) {
       console.warn(
-        `%c⚠️ ARIES AI AUTHENTICATION DIAGNOSTICS:
+        `%c⚠️ FOURVIA CHAT AUTHENTICATION DIAGNOSTICS:
 [ ] Supabase URL loaded: ${diagnostics.supabaseUrlLoaded ? '✅' : '❌'}
 [ ] Anon key loaded: ${diagnostics.anonKeyLoaded ? '✅' : '❌'}
 Please verify your production environment variables in your deployment dashboard.`,
@@ -216,7 +216,7 @@ Please verify your production environment variables in your deployment dashboard
       <aside style={styles.left} className="signup-left">
         <div style={styles.leftInner}>
           <Link href="/" style={styles.logoWrap}>
-            <img src="/logo.png" alt="Aries AI" style={{ height: 38 }} />
+            <img src="/logo.png" alt="Fourvia Chat" style={{ height: 38 }} />
           </Link>
 
           <div>
@@ -225,7 +225,7 @@ Please verify your production environment variables in your deployment dashboard
               <span style={{ color: G }}>paying customer</span>
             </h1>
             <p style={styles.heroSub}>
-              Aries AI replies on WhatsApp, picks up missed calls in Hindi + English, books
+              Fourvia Chat replies on WhatsApp, picks up missed calls in Hindi + English, books
               appointments automatically, and keeps your lead pipeline alive 24/7.
             </p>
 
@@ -261,7 +261,7 @@ Please verify your production environment variables in your deployment dashboard
         </div>
 
         <div style={styles.formCard} className="signup-form-card">
-          <h2 style={styles.formTitle}>Create your Aries AI account</h2>
+          <h2 style={styles.formTitle}>Create your Fourvia Chat account</h2>
           <p style={styles.formSub}>
             Fill in the details below to launch your free 14-day trial.
           </p>

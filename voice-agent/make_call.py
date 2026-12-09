@@ -93,7 +93,7 @@ async def dispatch_call(
 
 
 async def main():
-    parser = argparse.ArgumentParser(description="Trigger an outbound AI call via Aries AI Voice Agent.")
+    parser = argparse.ArgumentParser(description="Trigger an outbound AI call via Fourvia Chat Voice Agent.")
     parser.add_argument("--to",     required=True, help="Phone number to call (e.g. +91...)")
     parser.add_argument("--tenant", default="",    help="Tenant ID for multi-tenant config")
     parser.add_argument("--name",   default="",    help="Caller/lead name for personalisation")

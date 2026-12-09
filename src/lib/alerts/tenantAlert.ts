@@ -30,14 +30,14 @@ export async function notifyTenant(input: TenantAlertInput): Promise<void> {
 
   try {
     await resend.emails.send({
-      from: 'Aries AI Alerts <alerts@ariesai.in>',
+      from: 'Fourvia Chat Alerts <alerts@ariesai.in>',
       to: staffEmail,
       subject: `⚠️ ${subject}`,
       html:
         `<div style="font-family:system-ui,sans-serif;max-width:560px">` +
         `<h2 style="color:#d97706;margin:0 0 8px">${escapeHtml(subject)}</h2>` +
         `<p style="color:#374151;line-height:1.5">${escapeHtml(summary)}</p>` +
-        `<p style="color:#6b7280;font-size:12px;margin-top:16px">${escapeHtml(businessName)} · Aries AI · ${new Date().toISOString()}</p>` +
+        `<p style="color:#6b7280;font-size:12px;margin-top:16px">${escapeHtml(businessName)} · Fourvia Chat · ${new Date().toISOString()}</p>` +
         `</div>`,
     });
   } catch (err) {

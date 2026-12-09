@@ -490,7 +490,7 @@ export function Navbar() {
             }}
             style={{ display: "flex", alignItems: "center", textDecoration: "none" }}
           >
-            <img src="/logo.png" alt="Aries AI" style={{ height: 40 }} />
+            <img src="/logo.png" alt="Fourvia Chat" style={{ height: 40 }} />
           </Link>
 
           {/* Desktop nav */}
@@ -816,7 +816,7 @@ export function Stats() {
               <span style={{ color: "#a1a1aa", fontWeight: 700 }}>better than your staff.</span>
             </h2>
             <p style={{ fontSize: 19, color: "#9ca3af", maxWidth: 680, margin: "0 auto", lineHeight: 1.7 }}>
-              Every business is unique. Aries AI learns your menu, prices, FAQs, and tone, then answers like a trained team member.
+              Every business is unique. Fourvia Chat learns your menu, prices, FAQs, and tone, then answers like a trained team member.
             </p>
           </div>
         </Reveal>
@@ -1358,7 +1358,7 @@ export function Features() {
                 }}>
                   <ChatWindow 
                     avatarColor="linear-gradient(135deg,#25D366,#128C7E)"
-                    name="Aries AI · Your Business"
+                    name="Fourvia Chat · Your Business"
                     status="Online"
                     messages={hinglishMsgs}
                     activeMsg={activeMsg}
@@ -1366,7 +1366,7 @@ export function Features() {
                   />
                   <ChatWindow 
                     avatarColor="linear-gradient(135deg,#3B82F6,#1D4ED8)"
-                    name="Aries AI · Your Business"
+                    name="Fourvia Chat · Your Business"
                     status="Online"
                     messages={englishMsgs}
                     activeMsg={activeMsg}
@@ -1753,7 +1753,7 @@ export function UseCases() {
   const industries = [
     {
       title: "E-Commerce & Retail",
-      desc: "Automate abandoned cart recovery, send order updates, handle product inquiries and COD confirmations without lifting a finger. Aries runs your post-sale flow while you sleep.",
+      desc: "Automate abandoned cart recovery, send order updates, handle product inquiries and COD confirmations without lifting a finger. Fourvia Chat runs your post-sale flow while you sleep.",
       color: "#10B981",
       stat: { n: "3.2×", label: "conversion lift on cart recovery" },
       Visual: EcommerceVisual,
@@ -1796,7 +1796,7 @@ export function UseCases() {
               Built for <span style={{ color: G }}>modern businesses</span>
             </h2>
             <p style={{ fontSize: 19, color: "#374151", maxWidth: 580, marginTop: 16, lineHeight: 1.7, fontWeight: 500 }}>
-              Whatever your industry, Aries adapts to your workflows.
+              Whatever your industry, Fourvia Chat adapts to your workflows.
             </p>
           </div>
         </Reveal>
@@ -1966,7 +1966,7 @@ export function Integrations() {
               color: "#fff", marginBottom: 16,
               lineHeight: 1.1,
             }}>
-              Connect Aries with your
+              Connect Fourvia Chat with your
               <span style={{ color: G }}> existing stack</span>
             </h2>
             <p style={{ fontSize: 19, color: "#9ca3af", maxWidth: 640, margin: "0 auto", lineHeight: 1.7 }}>
@@ -2354,7 +2354,7 @@ export function Integrations() {
               <path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="#9ca3af" strokeWidth="1.8" strokeLinecap="round"/>
             </svg>
             <span style={{ fontSize: 13.5, color: "#9ca3af", lineHeight: 1.5 }}>
-              Google integrations use secure OAuth — AriesAI connects to{" "}
+              Google integrations use secure OAuth — Fourvia Chat connects to{" "}
               <span style={{ color: "#d1d5db" }}>Google Calendar</span> and{" "}
               <span style={{ color: "#d1d5db" }}>Google Sheets</span>{" "}
               to automate bookings and sync leads. We request only the minimum permissions needed.
@@ -2387,7 +2387,7 @@ export function HowItWorks() {
       n: "02",
       Icon: <IconBrain />,
       title: "Configure Your AI",
-      desc: "Tell us your business, services, and FAQs. Aries learns your business instantly.",
+      desc: "Tell us your business, services, and FAQs. Fourvia Chat learns your business instantly.",
       detail: "Trained in minutes",
     },
     {
@@ -3086,15 +3086,15 @@ export function FAQ() {
   const faqs = [
     {
       q: "How does the AI work? Does it need pre-configured templates?",
-      a: "No. Aries AI uses state-of-the-art Large Language Models (LLMs) that understand natural language dynamically. You simply connect your website, upload PDFs, or link Google Sheets, and the AI constructs contextual, accurate responses in real-time. No rigid, complex flowcharts or pre-written templates needed for standard chats."
+      a: "No. Fourvia Chat uses state-of-the-art Large Language Models (LLMs) that understand natural language dynamically. You simply connect your website, upload PDFs, or link Google Sheets, and the AI constructs contextual, accurate responses in real-time. No rigid, complex flowcharts or pre-written templates needed for standard chats."
     },
     {
       q: "Will my WhatsApp Business number get banned?",
-      a: "Absolutely not. Aries AI works 100% via the Official Meta Cloud API. By adhering to Meta's strict policies (e.g., using pre-approved templates for outbound broadcasts and dynamically answering incoming support chats), your business remains fully compliant and safe from standard platform bans."
+      a: "Absolutely not. Fourvia Chat works 100% via the Official Meta Cloud API. By adhering to Meta's strict policies (e.g., using pre-approved templates for outbound broadcasts and dynamically answering incoming support chats), your business remains fully compliant and safe from standard platform bans."
     },
     {
       q: "Does it support multiple Indian languages and Hinglish?",
-      a: "Yes! Aries AI is specifically trained for the Indian market. It responds flawlessly in Hindi (written in either Devanagari or English alphabets), English, and Hinglish (slang blend of Hindi/English). It also supports Tamil, Telugu, Marathi, Gujarati, Kannada, and Bengali seamlessly."
+      a: "Yes! Fourvia Chat is specifically trained for the Indian market. It responds flawlessly in Hindi (written in either Devanagari or English alphabets), English, and Hinglish (slang blend of Hindi/English). It also supports Tamil, Telugu, Marathi, Gujarati, Kannada, and Bengali seamlessly."
     },
     {
       q: "How do I train the AI on my product information?",
@@ -3102,7 +3102,7 @@ export function FAQ() {
     },
     {
       q: "Does it integrate with my existing tools (CRMs, sheets)?",
-      a: "Yes. Aries AI has first-class integrations with Google Sheets, Google Calendar, Meta Pixel, Shiprocket, and Razorpay. Additionally, you can trigger webhooks or connect it to tools like Pabbly Connect or Zapier to push lead data directly into any CRM or database."
+      a: "Yes. Fourvia Chat has first-class integrations with Google Sheets, Google Calendar, Meta Pixel, Shiprocket, and Razorpay. Additionally, you can trigger webhooks or connect it to tools like Pabbly Connect or Zapier to push lead data directly into any CRM or database."
     },
     {
       q: "Is there a free trial? Do I need a credit card to sign up?",
@@ -3203,7 +3203,7 @@ export function Footer() {
           }}
           style={{ display: "flex", alignItems: "center", textDecoration: "none" }}
         >
-          <img src="/logo.png" alt="Aries AI" style={{ height: 32, filter: "brightness(0) invert(1)" }} />
+          <img src="/logo.png" alt="Fourvia Chat" style={{ height: 32, filter: "brightness(0) invert(1)" }} />
         </Link>
         <div style={{ display: "flex", gap: 24, flexWrap: "wrap", fontSize: 13 }}>
           <Link href="/privacy" style={{ color: "#aaa", textDecoration: "none", transition: "color 150ms" }}
@@ -3232,7 +3232,7 @@ export function Footer() {
             Support
           </Link>
         </div>
-        <p style={{ fontSize: 13, margin: 0, color: "#666" }}>© 2026 Aries AI. All rights reserved.</p>
+        <p style={{ fontSize: 13, margin: 0, color: "#666" }}>© 2026 Fourvia AI Technologies LLP. All rights reserved.</p>
       </div>
     </footer>
   );
@@ -3303,7 +3303,7 @@ export function QuickStartSection() {
                   margin: 0,
                   maxWidth: 520
                 }}>
-                  Aries AI connects directly to WhatsApp Business API with no coding, no third-party tools, and no waiting weeks.
+                  Fourvia Chat connects directly to WhatsApp Business API with no coding, no third-party tools, and no waiting weeks.
                 </p>
               </div>
 
@@ -3320,7 +3320,7 @@ export function QuickStartSection() {
                   },
                   {
                     title: "Zero Tech Skills Needed",
-                    desc: "If you can use WhatsApp, you can set up Aries AI. Step-by-step onboarding included."
+                    desc: "If you can use WhatsApp, you can set up Fourvia Chat. Step-by-step onboarding included."
                   }
                 ].map((item, idx) => (
                   <div key={idx} style={{ display: "flex", gap: 14, alignItems: "flex-start" }}>
@@ -3378,7 +3378,7 @@ export function QuickStartSection() {
             <div className="quickstart-mockup">
               <img 
                 src="/last_mockup.png" 
-                alt="Aries AI Mockup"
+                alt="Fourvia Chat Mockup"
                 style={{ 
                   width: "100%", 
                   height: "100%", 

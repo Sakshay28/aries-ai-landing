@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { ContactsClient } from './_components/ContactsClient';
 
 export const metadata: Metadata = {
-  title: 'Contacts | Aries AI',
+  title: 'Contacts | Fourvia Chat',
   description: 'Conversational Intelligence and Identity System.',
 };
 

@@ -65,7 +65,7 @@ export async function GET(req: NextRequest) {
     }
 
     // 2. Fetch live spreadsheet name from Google Sheets API
-    let spreadsheetName = 'Aries CRM Mirror';
+    let spreadsheetName = 'Fourvia Chat CRM Mirror';
     try {
       const accessToken = decryptToken(cfg.access_token);
       if (accessToken) {

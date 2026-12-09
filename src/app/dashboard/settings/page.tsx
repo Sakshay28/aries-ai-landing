@@ -244,7 +244,7 @@ function PrivacyDataTab({ businessName }: { businessName: string }) {
 
       <SectionCard title="Account Access History" icon={ClipboardList}>
         <p className="text-sm" style={{ color: 'var(--muted-foreground)' }}>
-          Every change your team makes, and any time Aries AI support accesses your account, is logged
+          Every change your team makes, and any time Fourvia Chat support accesses your account, is logged
           and visible to you — not just promised.
         </p>
         <a
@@ -860,7 +860,7 @@ export default function SettingsPage() {
           <SectionCard title="Business Profile" icon={Building2}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <Field label="Business Name">
-                <Input value={settings.business_name} onChange={v => update('business_name', v)} placeholder="Aries Ventures" />
+                <Input value={settings.business_name} onChange={v => update('business_name', v)} placeholder="Your Business Name" />
               </Field>
               <Field label="Business Type">
                 <Input value={settings.business_type} onChange={v => update('business_type', v)} placeholder="Restaurant, Salon, E-commerce…" />
@@ -1727,7 +1727,7 @@ export default function SettingsPage() {
                 rows={7}
                 value={settings.lead_assigned_email_template || ''}
                 onChange={e => update('lead_assigned_email_template', e.target.value)}
-                placeholder={`A new lead (<strong>{{lead_name}}</strong>) from <strong>{{source}}</strong> has just been assigned to you at <strong>{{business_name}}</strong>.\n\nOpen your AriesAI dashboard to reply and manage this lead.`}
+                placeholder={`A new lead (<strong>{{lead_name}}</strong>) from <strong>{{source}}</strong> has just been assigned to you at <strong>{{business_name}}</strong>.\n\nOpen your Fourvia Chat dashboard to reply and manage this lead.`}
                 className="w-full rounded-xl px-3 py-2.5 text-sm resize-none outline-none transition-colors"
                 style={{
                   background: 'var(--input)',
@@ -1773,7 +1773,7 @@ export default function SettingsPage() {
               >
                 <div className="font-semibold text-xs uppercase tracking-widest mb-2" style={{ color: 'var(--muted-foreground)' }}>Platform default (what gets sent now)</div>
                 <p style={{ color: 'var(--foreground)' }}>Subject: <strong>New lead assigned — [Lead Name]</strong></p>
-                <p>A new lead from <em>Meta Ad</em> has been assigned to you at <em>[Business Name]</em>. Open your AriesAI dashboard to reply.</p>
+                <p>A new lead from <em>Meta Ad</em> has been assigned to you at <em>[Business Name]</em>. Open your Fourvia Chat dashboard to reply.</p>
               </div>
             )}
           </SectionCard>

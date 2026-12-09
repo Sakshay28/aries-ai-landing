@@ -130,7 +130,7 @@ const INTEGRATIONS: IntegrationDef[] = [
   {
     id: 'meta_ads',
     name: 'Meta Ads',
-    description: 'Connect your Facebook account to create Click-to-WhatsApp campaigns, track leads from ads, and automatically engage every lead with Aries AI.',
+    description: 'Connect your Facebook account to create Click-to-WhatsApp campaigns, track leads from ads, and automatically engage every lead with Fourvia Chat.',
     icon: MetaIcon,
     color: 'text-[#1877F2]',
     bgColor: 'bg-[#1877F2]/10',
@@ -174,7 +174,7 @@ const INTEGRATIONS: IntegrationDef[] = [
     redirectUrl: '/dashboard/integrations/shiprocket',
     redirectLabel: 'Open Shiprocket integration',
     redirectBullets: [
-      'Create shipments, assign couriers/AWB, schedule pickup, and generate labels from the Aries dashboard',
+      'Create shipments, assign couriers/AWB, schedule pickup, and generate labels from the Fourvia Chat dashboard',
       'Live tracking updates flow back in via webhook and update the order automatically',
       'Automated WhatsApp shipment updates to the customer as status changes',
       'AI answers "where is my order?" using live Shiprocket tracking data',
@@ -495,7 +495,7 @@ export function IntegrationsClient() {
         <header className="space-y-2">
           <h1 className="text-2xl font-semibold tracking-tight">Integrations</h1>
           <p className="text-muted-foreground text-sm max-w-2xl">
-            Connect Aries AI to your existing tools to create seamless automated workflows.
+            Connect Fourvia Chat to your existing tools to create seamless automated workflows.
           </p>
           {!loading && connected.length > 0 && (
             <p className="text-xs text-emerald-500 font-medium">

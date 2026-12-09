@@ -117,7 +117,7 @@ async def _create_booking_calcom(start_time: str, caller_name: str,
             "language":    "en",
         },
         "bookingFieldsResponses": {
-            "notes": notes or f"Booked via Aries AI Voice Agent. Phone: {caller_phone}",
+            "notes": notes or f"Booked via Fourvia Chat Voice Agent. Phone: {caller_phone}",
         },
     }
     try:
@@ -153,7 +153,7 @@ async def _create_booking_gcal(start_time: str, caller_name: str, caller_phone: 
         dt_end   = dt_start + timedelta(minutes=30)
         event = {
             "summary":     f"Appointment — {caller_name}",
-            "description": f"Phone: {caller_phone}\nNotes: {notes}\nBooked via Aries AI Voice Agent",
+            "description": f"Phone: {caller_phone}\nNotes: {notes}\nBooked via Fourvia Chat Voice Agent",
             "start": {"dateTime": dt_start.isoformat(), "timeZone": "Asia/Kolkata"},
             "end":   {"dateTime": dt_end.isoformat(),   "timeZone": "Asia/Kolkata"},
         }

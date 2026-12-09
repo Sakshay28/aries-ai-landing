@@ -1,12 +1,12 @@
 // ═══════════════════════════════════════════════════════════
-// 🏢 Aries AI Platform Sender
+// 🏢 Fourvia Chat Platform Sender
 // ═══════════════════════════════════════════════════════════
-// Sends WhatsApp messages FROM the Aries AI platform number
+// Sends WhatsApp messages FROM the Fourvia Chat platform number
 // (8107722269, phone_number_id=1207672335754940).
 //
 // Used when a client's own WABA cannot reach their staff —
 // window closed + no approved client template (Meta error 3835016).
-// Templates are registered ONCE on the Aries AI WABA and work
+// Templates are registered ONCE on the Fourvia Chat WABA and work
 // for every client with no per-client Meta setup needed.
 //
 // Required env var:
@@ -82,7 +82,7 @@ import type { SystemEventType } from '@/lib/whatsapp/templateManager';
 
 const PLATFORM_KEEPALIVE_TEMPLATE = 'staff_keepalive';
 
-// Aries AI's own WABA phone_number_id (see header comment). Used whenever
+// Fourvia Chat's own WABA phone_number_id (see header comment). Used whenever
 // PLATFORM_WA_PHONE_NUMBER_ID isn't set in the environment, so a missing/
 // misconfigured env var can't silently break platform-wide alert delivery.
 // The tenant row holding these credentials is NOT named "Aries AI" in the
@@ -182,7 +182,7 @@ const GENERIC_TEMPLATE = {
 };
 
 // Always returns true — the platform sender discovers its creds from the DB
-// (Aries AI tenant row). No env var required for the gate check.
+// (Fourvia Chat tenant row). No env var required for the gate check.
 export function isPlatformConfigured(): boolean {
   return true;
 }
@@ -216,7 +216,7 @@ async function getPlatformCreds(): Promise<{ token: string; phoneId: string; ten
 /** PostgREST `.or()` filter excluding rows logged by logPlatformSend (staff alerts). */
 export const NOT_PLATFORM_ALERT_FILTER = 'metadata.is.null,metadata->>platform_alert.is.null';
 
-// Logs a platform send to the messages table under the Aries AI tenant so the
+// Logs a platform send to the messages table under the Fourvia Chat tenant so the
 // existing webhook status pipeline marks it sent→delivered→read→failed and it
 // shows in the dashboard. This is what makes staff-alert delivery *visible and
 // verifiable* per phone instead of a blind "accepted by Meta".
@@ -320,7 +320,7 @@ const UNIVERSAL_FALLBACK = {
 };
 
 /**
- * Sends the right structured template for each event type from the Aries AI
+ * Sends the right structured template for each event type from the Fourvia Chat
  * platform number. Picks booking / assistance / payment / cancellation template
  * automatically. If that specific template send fails (e.g. it is still pending
  * Meta approval), it retries once with the universally-approved assistance
@@ -355,8 +355,8 @@ export async function sendPlatformEventAlert(
 }
 
 /**
- * Sends a keepalive ping from the Aries AI platform number.
- * Opens or renews the 24h window between Aries AI and the staff phone.
+ * Sends a keepalive ping from the Fourvia Chat platform number.
+ * Opens or renews the 24h window between Fourvia Chat and the staff phone.
  */
 export async function sendPlatformKeepalive(
   toPhone: string,
@@ -370,7 +370,7 @@ export async function sendPlatformKeepalive(
     let messageId: string | undefined;
     let displayText: string;
     if (platformWindowOpen) {
-      displayText = `📋 Aries AI check-in for *${businessName}*.\n\nTap below to confirm you're receiving booking and handoff alerts on this number.`;
+      displayText = `📋 Fourvia Chat check-in for *${businessName}*.\n\nTap below to confirm you're receiving booking and handoff alerts on this number.`;
       const res = await sendInteractiveButtonsMessage(
         creds.token, creds.phoneId, toPhone,
         displayText,

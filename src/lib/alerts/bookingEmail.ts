@@ -58,13 +58,13 @@ export async function sendBookingAlertEmail(params: BookingAlertEmailParams): Pr
       <tr><td colspan="2" style="padding-top:12px;border-top:1px solid #f3f4f6"></td></tr>
       <tr><td style="padding:6px 0;color:#6b7280;font-size:14px">Reservation ID</td><td style="padding:6px 0;font-size:13px;font-family:monospace;color:#4f46e5">${esc(reservationId)}</td></tr>
     </table>
-    <p style="margin:20px 0 0;font-size:12px;color:#9ca3af">Sent by Aries AI · ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })} IST</p>
+    <p style="margin:20px 0 0;font-size:12px;color:#9ca3af">Sent by Fourvia Chat · ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })} IST</p>
   </div>
 </div>`;
 
   try {
     await resend.emails.send({
-      from: 'Aries AI Bookings <alerts@ariesai.in>',
+      from: 'Fourvia Chat Bookings <alerts@ariesai.in>',
       to: staffEmail,
       subject: `🔔 New Booking — ${customerName} for ${guestCount} on ${date}`,
       html,

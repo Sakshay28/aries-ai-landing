@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Data Deletion Request — Aries AI',
-  description: 'How to request deletion of your personal data from the Aries AI platform.',
+  title: 'Data Deletion Request — Fourvia Chat',
+  description: 'How to request deletion of your personal data from the Fourvia Chat platform.',
   robots: { index: true, follow: true },
 };
 
@@ -14,25 +14,25 @@ export default function DataDeletionPage() {
     <div style={{ fontFamily: "'Inter', sans-serif", background: "#fff", color: "#111", minHeight: "100vh" }}>
       <nav style={{ padding: "0 40px", height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", gap: 8 }}>
-          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Aries <span style={{ color: "#25D366" }}>AI</span></span>
+          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Fourvia <span style={{ color: "#25D366" }}>Chat</span></span>
         </Link>
         <Link href="/" style={{ color: "#25D366", fontWeight: 600, textDecoration: "none", fontSize: 14 }}>← Back to Home</Link>
       </nav>
 
       <div style={{ maxWidth: 720, margin: "0 auto", padding: "60px 24px 120px" }}>
         <h1 style={{ fontSize: 36, fontWeight: 800, marginBottom: 8, letterSpacing: "-1px" }}>Data Deletion Instructions</h1>
-        <p style={{ color: "#999", fontSize: 14, marginBottom: 48 }}>How to request deletion of your data from Aries AI</p>
+        <p style={{ color: "#999", fontSize: 14, marginBottom: 48 }}>How to request deletion of your data from Fourvia Chat</p>
 
         <div style={{ padding: "24px", background: "#f0fdf4", borderRadius: 16, border: "1px solid #bbf7d0", marginBottom: 36 }}>
           <h3 style={{ fontSize: 16, fontWeight: 700, color: "#16a34a", marginBottom: 8 }}>Your Data, Your Control</h3>
           <p style={{ fontSize: 14, color: "#555", lineHeight: 1.7 }}>
-            At Aries AI, we respect your right to control your personal data. You can request complete deletion of your account and all associated data at any time.
+            At Fourvia Chat, we respect your right to control your personal data. You can request complete deletion of your account and all associated data at any time.
           </p>
         </div>
 
         <Section title="Option 1: Self-Service (Dashboard)">
           <ol style={{ paddingLeft: 20, lineHeight: 2.2 }}>
-            <li>Log in to your Aries AI dashboard at <a href="https://ariesai.in/dashboard" style={{ color: "#25D366" }}>ariesai.in/dashboard</a></li>
+            <li>Log in to your Fourvia Chat dashboard at <a href="https://ariesai.in/dashboard" style={{ color: "#25D366" }}>ariesai.in/dashboard</a></li>
             <li>Navigate to <strong>Settings → Account</strong></li>
             <li>Click <strong>&quot;Delete My Account&quot;</strong></li>
             <li>Confirm the deletion in the popup dialog</li>
@@ -45,7 +45,7 @@ export default function DataDeletionPage() {
           <ul style={{ paddingLeft: 20, lineHeight: 2, marginTop: 12 }}>
             <li>Subject: <strong>&quot;Data Deletion Request&quot;</strong></li>
             <li>Your registered email address</li>
-            <li>Your business name (as registered on Aries AI)</li>
+            <li>Your business name (as registered on Fourvia Chat)</li>
           </ul>
           We will process your request within <strong>5 business days</strong> and send confirmation once complete.
         </Section>

@@ -21,9 +21,9 @@ export default function AppHeader() {
       </Button>
       <Link href="/" className="flex items-center gap-2 hover:opacity-90 transition-opacity">
         <div className="flex h-7 w-7 items-center justify-center rounded bg-white overflow-hidden shadow-sm">
-          <Image src="/logo.png" alt="Aries AI Logo" width={28} height={28} className="object-cover" />
+          <Image src="/logo-mark.png" alt="Fourvia Chat Logo" width={28} height={28} className="object-contain" />
         </div>
-        <span className="text-sm font-bold tracking-tight text-foreground">Aries AI</span>
+        <span className="text-sm font-bold tracking-tight text-foreground">Fourvia Chat</span>
       </Link>
       <div className="flex items-center gap-1">
       </div>

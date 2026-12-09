@@ -60,7 +60,7 @@ def notify_booking_confirmed(
         f"🎙️ *Voice:*       {tts_voice or '—'}\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         + (f"💬 *AI Summary:*\n_{ai_summary}_\n\n" if ai_summary else "")
-        + f"_Booked via Aries AI Voice Agent_ 🤖"
+        + f"_Booked via Fourvia Chat Voice Agent_ 🤖"
     )
     return send_telegram(message, chat_id=tenant_chat_id)
 
@@ -77,7 +77,7 @@ def notify_booking_cancelled(
         f"🔖 *Booking ID:* `{booking_id}`\n"
         f"💬 *Reason:*     {reason or 'Caller changed mind'}\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"_Aries AI Voice Agent_ 🤖"
+        f"_Fourvia Chat Voice Agent_ 🤖"
     )
     return send_telegram(message, chat_id=tenant_chat_id)
 
@@ -97,7 +97,7 @@ def notify_call_no_booking(
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         + f"💬 *Summary:*\n_{ai_summary or call_summary or 'Caller did not schedule.'}_\n\n"
         + f"_Consider a manual follow-up_ 📲\n"
-        f"_Aries AI Voice Agent_ 🤖"
+        f"_Fourvia Chat Voice Agent_ 🤖"
     )
     return send_telegram(message, chat_id=tenant_chat_id)
 
@@ -111,7 +111,7 @@ def notify_agent_error(caller_phone: str, error: str) -> bool:
         f"📞 *Phone:*  `{caller_phone}`\n"
         f"🔴 *Error:*  `{error}`\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"_Aries AI Voice Agent_ 🤖"
+        f"_Fourvia Chat Voice Agent_ 🤖"
     )
     return send_telegram(message)
 

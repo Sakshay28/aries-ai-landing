@@ -31,7 +31,7 @@ async def setup_outbound_trunk():
         trunk = await lk_api.sip.create_sip_outbound_trunk(
             api.CreateSIPOutboundTrunkRequest(
                 trunk=api.SIPOutboundTrunkInfo(
-                    name="VoBiz Outbound Trunk — Aries AI",
+                    name="VoBiz Outbound Trunk — Fourvia Chat",
                     address=sip_domain,
                     numbers=[outbound_number],
                     auth_username=username,

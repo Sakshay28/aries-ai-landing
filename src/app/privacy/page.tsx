@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Aries AI',
-  description: 'How Aries AI collects, uses, and protects your personal data.',
+  title: 'Privacy Policy | Fourvia Chat',
+  description: 'How Fourvia Chat collects, uses, and protects your personal data.',
   robots: { index: true, follow: true },
 };
 
@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       {/* Nav */}
       <nav style={{ padding: "0 40px", height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", gap: 8 }}>
-          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Aries <span style={{ color: "#25D366" }}>AI</span></span>
+          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Fourvia <span style={{ color: "#25D366" }}>Chat</span></span>
         </Link>
         <Link href="/" style={{ color: "#25D366", fontWeight: 600, textDecoration: "none", fontSize: 14 }}>← Back to Home</Link>
       </nav>
@@ -26,7 +26,7 @@ export default function PrivacyPolicyPage() {
         <p style={{ color: "#999", fontSize: 14, marginBottom: 48 }}>Last updated: July 17, 2026</p>
 
         <Section title="1. Introduction">
-          Aries AI (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) operates the ariesai.in website and the Aries AI platform (the &quot;Service&quot;). This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
+          Fourvia AI Technologies LLP (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) operates the ariesai.in website and the Fourvia Chat platform (the &quot;Service&quot;). This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
         </Section>
 
         <Section title="2. Information We Collect">
@@ -102,7 +102,7 @@ export default function PrivacyPolicyPage() {
         <Section title="11. Contact Us">
           If you have any questions about this Privacy Policy, please contact us at:
           <div style={{ marginTop: 12, padding: "16px 20px", background: "#f8fafb", borderRadius: 12, border: "1px solid #eee" }}>
-            <strong>Aries AI Support Team</strong><br />
+            <strong>Fourvia Chat Support Team</strong><br />
             General Information: <a href="mailto:info@ariesai.in" style={{ color: "#25D366" }}>info@ariesai.in</a><br />
             Technical Support: <a href="mailto:support@ariesai.in" style={{ color: "#25D366" }}>support@ariesai.in</a><br />
             Website: <a href="https://ariesai.in" style={{ color: "#25D366" }}>ariesai.in</a>

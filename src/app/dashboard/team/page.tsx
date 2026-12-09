@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { TeamClient } from './_components/TeamClient';
 
 export const metadata: Metadata = {
-  title: 'Team Management | Aries AI',
+  title: 'Team Management | Fourvia Chat',
   description: 'Invite team members, assign roles, and manage access to your workspace.',
 };
 

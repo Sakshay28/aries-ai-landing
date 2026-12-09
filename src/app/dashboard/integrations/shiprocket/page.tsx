@@ -4,7 +4,7 @@ import { ShiprocketDashboard } from './_components/ShiprocketDashboard';
 import { FeaturePageGate } from '../../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Shiprocket Integration | Aries AI',
+  title: 'Shiprocket Integration | Fourvia Chat',
   description: 'Connect Shiprocket to ship orders, track shipments, and send WhatsApp delivery updates.',
 };
 

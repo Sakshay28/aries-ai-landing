@@ -134,7 +134,7 @@ async function runStaffKeepalive(): Promise<{ pinged: number; skipped: number; f
         pinged++;
       } else if (isPlatformConfigured()) {
         // Client WABA can't reach this phone (window closed, no approved template).
-        // Fall back to Aries AI's platform number — templates registered once on
+        // Fall back to Fourvia Chat's platform number — templates registered once on
         // the platform WABA, works for every client with no per-client Meta setup.
         const platformOutcome = await sendPlatformKeepalive(phone, tenant.business_name || 'your business', session.windowOpen);
         if (platformOutcome === 'ok') {
@@ -167,7 +167,7 @@ async function pingStaffPhone(
     try {
       await sendInteractiveButtonsMessage(
         token, tenant.wa_phone_number_id, phone,
-        `📋 Quick check-in from your Aries AI bot for *${tenant.business_name || 'your business'}*.\n` +
+        `📋 Quick check-in from your Fourvia Chat bot for *${tenant.business_name || 'your business'}*.\n` +
         `Tap below so we know you're getting booking, cancellation, and handoff alerts here.`,
         [{ id: 'staff_keepalive_ack', title: '✅ Got it' }],
       );

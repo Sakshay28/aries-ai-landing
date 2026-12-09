@@ -471,7 +471,7 @@ async function triggerEmailFallback(
   console.log(`[TRACE:${traceId}] Triggering fallback Resend email dispatch to: ${staffEmail}`);
   await notifyTenant({
     staffEmail,
-    businessName: tenant?.business_name || 'Aries Business',
+    businessName: tenant?.business_name || 'Your business',
     subject: `[ALERT FALLBACK] ${title}`,
     summary: body,
   }).catch(e => console.error(`[TRACE:${traceId}] Resend dispatch failed:`, e.message));

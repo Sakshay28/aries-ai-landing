@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Aries AI',
-  description: 'Terms and conditions for using the Aries AI WhatsApp automation platform.',
+  title: 'Terms of Service | Fourvia Chat',
+  description: 'Terms and conditions for using the Fourvia Chat WhatsApp automation platform.',
   robots: { index: true, follow: true },
 };
 
@@ -15,7 +15,7 @@ export default function TermsPage() {
       {/* Nav */}
       <nav style={{ padding: "0 40px", height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
         <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", gap: 8 }}>
-          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Aries <span style={{ color: "#25D366" }}>AI</span></span>
+          <span style={{ fontSize: 20, fontWeight: 800, color: "#111", letterSpacing: "-0.5px" }}>Fourvia <span style={{ color: "#25D366" }}>Chat</span></span>
         </Link>
         <Link href="/" style={{ color: "#25D366", fontWeight: 600, textDecoration: "none", fontSize: 14 }}>← Back to Home</Link>
       </nav>
@@ -26,11 +26,11 @@ export default function TermsPage() {
         <p style={{ color: "#999", fontSize: 14, marginBottom: 48 }}>Last updated: May 7, 2026</p>
 
         <Section title="1. Acceptance of Terms">
-          By accessing or using the Aries AI platform (&quot;Service&quot;) operated by Nexora (&quot;Company&quot;, &quot;we&quot;, &quot;us&quot;), you agree to be bound by these Terms of Service. If you disagree with any part of these terms, you may not access the Service.
+          By accessing or using the Fourvia Chat platform (&quot;Service&quot;) operated by Fourvia AI Technologies LLP (&quot;Company&quot;, &quot;we&quot;, &quot;us&quot;), you agree to be bound by these Terms of Service. If you disagree with any part of these terms, you may not access the Service.
         </Section>
 
         <Section title="2. Description of Service">
-          Aries AI provides an AI-powered WhatsApp Business automation platform that enables businesses to automate customer conversations, capture leads, and manage communications directly through Meta&apos;s official WhatsApp Business API.
+          Fourvia Chat provides an AI-powered WhatsApp Business automation platform that enables businesses to automate customer conversations, capture leads, and manage communications directly through Meta&apos;s official WhatsApp Business API.
         </Section>
 
         <Section title="3. Account Registration">
@@ -88,7 +88,7 @@ export default function TermsPage() {
         </Section>
 
         <Section title="9. Limitation of Liability">
-          To the maximum extent permitted by law, Aries AI shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or business opportunities, arising out of your use of the Service.
+          To the maximum extent permitted by law, Fourvia AI Technologies LLP shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or business opportunities, arising out of your use of the Service.
         </Section>
 
         <Section title="10. Termination">
@@ -106,7 +106,7 @@ export default function TermsPage() {
         <Section title="13. Contact">
           For questions about these Terms, contact us at:
           <div style={{ marginTop: 12, padding: "16px 20px", background: "#f8fafb", borderRadius: 12, border: "1px solid #eee" }}>
-            <strong>Aries AI Support Team</strong><br />
+            <strong>Fourvia Chat Support Team</strong><br />
             General Information: <a href="mailto:info@ariesai.in" style={{ color: "#25D366" }}>info@ariesai.in</a><br />
             Technical Support: <a href="mailto:support@ariesai.in" style={{ color: "#25D366" }}>support@ariesai.in</a><br />
             Website: <a href="https://ariesai.in" style={{ color: "#25D366" }}>ariesai.in</a>

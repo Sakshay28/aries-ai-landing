@@ -312,10 +312,10 @@ export default function AISettingsPage() {
       
       if (name.includes('aries') || welcome.includes('aries') || welcome.includes('software') || welcome.includes('automation') || personality.includes('saas')) {
         setSampleQuestions([
-          "What is Aries AI?",
-          "Can Aries automate bookings?",
-          "How much does Aries cost?",
-          "We already have staff, why do we need Aries?"
+          "What is Fourvia Chat?",
+          "Can Fourvia Chat automate bookings?",
+          "How much does Fourvia Chat cost?",
+          "We already have staff, why do we need Fourvia Chat?"
         ]);
       } else if (welcome.includes('trek') || welcome.includes('hike') || welcome.includes('camp') || personality.includes('trekking')) {
         setSampleQuestions([
@@ -1200,7 +1200,7 @@ export default function AISettingsPage() {
                   Meet Your New AI Staff Member
                 </h2>
                 <p className="text-muted-foreground text-sm max-w-md mx-auto leading-relaxed">
-                  Aries AI operates 24/7 over WhatsApp to greet guests, handle reservations, and answer menu questions. Let's pre-fill its instructions in 15 seconds.
+                  Fourvia Chat operates 24/7 over WhatsApp to greet guests, handle reservations, and answer menu questions. Let's pre-fill its instructions in 15 seconds.
                 </p>
               </section>
 

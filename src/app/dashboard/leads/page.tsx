@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { LeadsClient } from './_components/LeadsClient';
 
 export const metadata: Metadata = {
-  title: 'Leads Pipeline | Aries AI',
+  title: 'Leads Pipeline | Fourvia Chat',
   description: 'Track your leads through the sales pipeline with AI-powered scoring.',
 };
 

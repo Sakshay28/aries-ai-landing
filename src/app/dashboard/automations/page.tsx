@@ -3,7 +3,7 @@ import { AutomationsClient } from './_components/AutomationsClient';
 import { FeaturePageGate } from '../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Automations | Aries AI',
+  title: 'Automations | Fourvia Chat',
   description: 'AI-native conversational automation operating system.',
 };
 

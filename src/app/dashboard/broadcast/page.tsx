@@ -3,7 +3,7 @@ import { BroadcastClient } from './_components/BroadcastClient';
 import { FeaturePageGate } from '../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Broadcasts | Aries AI',
+  title: 'Broadcasts | Fourvia Chat',
   description: 'Manage conversational broadcasts and AI outreach.',
 };
 

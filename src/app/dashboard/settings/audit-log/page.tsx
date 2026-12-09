@@ -33,7 +33,7 @@ const ACTION_COLORS: Record<string, string> = {
   data_export_requested: "#0EA5E9",
   account_deletion_requested: "#EF4444",
   account_deletion_cancelled: "#22C55E",
-  // Platform-admin (Aries AI support staff) actions — deliberately distinct
+  // Platform-admin (Fourvia Chat support staff) actions — deliberately distinct
   // from the team's own colors above so they stand out at a glance.
   platform_admin_viewed_credentials: "#FB923C",
   platform_admin_edited_tenant:      "#FB923C",
@@ -45,10 +45,10 @@ const ACTION_COLORS: Record<string, string> = {
 // internal log line — these are written for the client reading their own
 // account's history, not for an engineer reading a database column.
 const READABLE_LABELS: Record<string, string> = {
-  platform_admin_viewed_credentials: "Aries AI support viewed your account settings",
-  platform_admin_edited_tenant:      "Aries AI support updated your account settings",
-  platform_admin_impersonated:       "Aries AI support logged in to your account (support session)",
-  platform_admin_approved_signup:    "Aries AI support approved your account",
+  platform_admin_viewed_credentials: "Fourvia Chat support viewed your account settings",
+  platform_admin_edited_tenant:      "Fourvia Chat support updated your account settings",
+  platform_admin_impersonated:       "Fourvia Chat support logged in to your account (support session)",
+  platform_admin_approved_signup:    "Fourvia Chat support approved your account",
   data_export_requested:             "Your data was exported",
   account_deletion_requested:        "Account deletion was requested",
   account_deletion_cancelled:        "Account deletion was cancelled",
@@ -91,7 +91,7 @@ export default function AuditLogPage() {
           <div>
             <h1 className="text-[18px] font-bold" style={{ color: "var(--foreground)" }}>Audit Log</h1>
             <p className="text-[12px]" style={{ color: "var(--muted-foreground)" }}>
-              Every configuration change, sorted by latest, including any time Aries AI support accessed this account
+              Every configuration change, sorted by latest, including any time Fourvia Chat support accessed this account
             </p>
           </div>
         </div>
@@ -150,7 +150,7 @@ export default function AuditLogPage() {
                     <div className="flex items-center gap-3 mt-1">
                       {entry.actor_email && (
                         <span className="flex items-center gap-1 text-[10px]" style={{ color: "var(--muted-foreground)" }}>
-                          <User className="w-2.5 h-2.5" />{isSupportAccess ? "Aries AI Support" : entry.actor_email}
+                          <User className="w-2.5 h-2.5" />{isSupportAccess ? "Fourvia Chat Support" : entry.actor_email}
                         </span>
                       )}
                       <span className="flex items-center gap-1 text-[10px]" style={{ color: "var(--muted-foreground)" }}>

@@ -4,7 +4,7 @@ import { ShopifyDashboard } from './_components/ShopifyDashboard';
 import { FeaturePageGate } from '../../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Shopify Integration | Aries AI',
+  title: 'Shopify Integration | Fourvia Chat',
   description: 'Connect a Shopify Custom App, sync your catalog, and power AI shopping over WhatsApp.',
 };
 

@@ -8,7 +8,7 @@ import { env } from "@/lib/env";
 import { isPlanPaused } from "@/lib/tenant/pause";
 import PausedScreen from "./PausedScreen";
 
-export const metadata: Metadata = { title: "Account paused | Aries AI" };
+export const metadata: Metadata = { title: "Account paused | Fourvia Chat" };
 
 // Real numbers only. The last reply is the point customers stopped hearing back:
 // nothing outbound leaves a paused account, so it needs no separate pause date.

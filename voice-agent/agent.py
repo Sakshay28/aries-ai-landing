@@ -87,7 +87,7 @@ def get_live_config(tenant_id: str | None = None, phone_number: str | None = Non
         "lang_preset":               config.get("lang_preset", "multilingual"),
         "max_turns":                 config.get("max_turns", 25),
         "tenant_id":                 config.get("tenant_id", tenant_id or ""),
-        "business_name":             config.get("business_name", "Aries AI"),
+        "business_name":             config.get("business_name", "Fourvia Chat"),
         **config,
     }
 
@@ -257,7 +257,7 @@ class OutboundAssistant(Agent):
         super().__init__(instructions=final_instructions, tools=tools)
 
     async def on_enter(self):
-        business_name = self._live_config.get("business_name", "Aries AI")
+        business_name = self._live_config.get("business_name", "Fourvia Chat")
         greeting = self._live_config.get(
             "first_line",
             f"Namaste! This is Aria from {business_name}. How can I help you today?"

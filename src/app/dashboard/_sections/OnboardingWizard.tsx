@@ -113,7 +113,7 @@ export function OnboardingWizard() {
                     <Sparkles className="w-6 h-6 text-background" />
                   </div>
                   <h2 className="text-2xl font-semibold tracking-tight text-foreground mb-2">
-                    Welcome to Aries AI
+                    Welcome to Fourvia Chat
                   </h2>
                   <p className="text-[15px] text-muted-foreground leading-relaxed max-w-md">
                     You're 4 steps away from launching your autonomous customer operations. Let's get everything set up.

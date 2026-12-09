@@ -97,7 +97,7 @@ export class ShopifyClient {
     this.accessToken = creds.accessToken;
     this.apiVersion = creds.apiVersion || DEFAULT_API_VERSION;
     this.fetchImpl = opts.fetchImpl || fetch;
-    this.userAgent = opts.userAgent || 'AriesAI/1.0 (+https://aries.ai)';
+    this.userAgent = opts.userAgent || 'FourviaChat/1.0 (+https://ariesai.in)';
     if (!this.accessToken) throw new Error('ShopifyClient: missing accessToken');
   }
 

@@ -464,7 +464,7 @@ function NewShowcaseSection() {
             color: "#fff",
             marginBottom: 20
           }}>
-            See Aries AI <span style={{ color: G }}>in action</span>
+            See Fourvia Chat <span style={{ color: G }}>in action</span>
           </h2>
           <p style={{
             fontSize: 19,

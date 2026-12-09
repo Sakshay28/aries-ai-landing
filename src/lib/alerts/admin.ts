@@ -62,7 +62,7 @@ export async function notifyAdmin(input: AdminAlertInput): Promise<void> {
 
   try {
     await resend.emails.send({
-      from: 'Aries AI Alerts <alerts@ariesai.in>',
+      from: 'Fourvia Chat Alerts <alerts@ariesai.in>',
       to,
       subject: `🚨 ${subject}`,
       html:

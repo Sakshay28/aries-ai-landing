@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { BillingClient } from './_components/BillingClient';
 
 export const metadata: Metadata = {
-  title: 'Billing | Aries AI',
+  title: 'Billing | Fourvia Chat',
   description: 'Manage your subscription and billing details.',
 };
 

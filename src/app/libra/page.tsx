@@ -272,7 +272,7 @@ export default function LibraLanding() {
           </div>
           <div>
             <h4 style={{ color: "#fff", fontSize: 13, fontWeight: 700, marginBottom: 14, textTransform: "uppercase", letterSpacing: 0.6 }}>Family</h4>
-            <a href="https://ariesai.in" style={{ display: "block", padding: "4px 0", color: "#aaa", fontSize: 14, textDecoration: "none" }}>Aries AI (WhatsApp)</a>
+            <a href="https://ariesai.in" style={{ display: "block", padding: "4px 0", color: "#aaa", fontSize: 14, textDecoration: "none" }}>Fourvia Chat (WhatsApp)</a>
           </div>
         </div>
         <div style={{ borderTop: "1px solid #222", marginTop: 40, paddingTop: 24, textAlign: "center", fontSize: 12 }}>© 2026 Libra AI. All rights reserved.</div>

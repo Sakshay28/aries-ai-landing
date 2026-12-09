@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════
-// 🌗 Brand Configuration — Aries AI ↔ Libra AI
+// 🌗 Brand Configuration — Fourvia Chat ↔ Libra AI
 // ═══════════════════════════════════════════════════════════
 // Single source of truth for brand-specific copy, colors, and
 // channel mappings. Read by:
@@ -13,7 +13,7 @@ export type Brand = 'aries' | 'libra';
 
 export interface BrandConfig {
   id: Brand;
-  name: string;            // "Aries AI"
+  name: string;            // "Fourvia Chat"
   domain: string;          // "ariesai.in"
   channel: 'whatsapp' | 'instagram';
   primaryColor: string;
@@ -26,7 +26,7 @@ export interface BrandConfig {
 export const BRANDS: Record<Brand, BrandConfig> = {
   aries: {
     id: 'aries',
-    name: 'Aries AI',
+    name: 'Fourvia Chat',
     domain: 'ariesai.in',
     channel: 'whatsapp',
     primaryColor: '#25D366',  // WhatsApp green

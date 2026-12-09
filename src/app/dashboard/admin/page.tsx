@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { getCurrentUser } from '@/lib/auth/getCurrentUser';
 import { AdminDashboardClient } from './_components/AdminDashboardClient';
 
-export const metadata: Metadata = { title: 'Admin Dashboard | Aries AI' };
+export const metadata: Metadata = { title: 'Admin Dashboard | Fourvia Chat' };
 
 export default async function AdminDashboardPage() {
   const me = await getCurrentUser();

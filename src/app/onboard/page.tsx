@@ -197,7 +197,7 @@ function OnboardContent() {
         <div style={styles.successWrap}>
           <div style={styles.successIcon}>🎉</div>
           <h1 style={styles.successTitle}>You're all set!</h1>
-          <p style={styles.successSub}>Taking you to your Aries AI dashboard…</p>
+          <p style={styles.successSub}>Taking you to your Fourvia Chat dashboard…</p>
           <div style={styles.successDots}>
             {[0,1,2].map(i => (
               <div key={i} style={{ ...styles.dot, animationDelay: `${i * 0.18}s` }} />
@@ -214,7 +214,7 @@ function OnboardContent() {
       <aside style={styles.left}>
         <div style={styles.leftInner}>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", textDecoration: "none" }}>
-            <img src="/logo.png" alt="Aries AI" style={{ height: 36 }} />
+            <img src="/logo.png" alt="Fourvia Chat" style={{ height: 36 }} />
           </Link>
 
           <div>
@@ -535,7 +535,7 @@ function OnboardContent() {
                       Secure, managed activation
                     </div>
                     <div style={{ fontSize: 12, color: "#475569", lineHeight: 1.55 }}>
-                      Our team will securely link your WhatsApp Business number to the Aries AI gateway. No technical work needed from your side.
+                      Our team will securely link your WhatsApp Business number to the Fourvia Chat gateway. No technical work needed from your side.
                     </div>
                   </div>
                 </div>

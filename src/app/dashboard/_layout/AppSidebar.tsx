@@ -205,14 +205,17 @@ function SidebarBody({
       <div className="flex h-14 items-center justify-between px-4">
         {isOpen && (
           <Link href="/" prefetch={false} className="flex items-center hover:opacity-90 transition-opacity">
-            <Image 
-              src="/logo.png" 
-              alt="Aries AI" 
-              width={100} 
-              height={36} 
-              className="object-contain h-9 w-auto"
+            <Image
+              src="/logo-mark.png"
+              alt=""
+              width={28}
+              height={28}
+              className="object-contain h-7 w-7"
               priority
             />
+            <span className="ml-2 text-[15px] font-semibold tracking-tight text-foreground whitespace-nowrap">
+              Fourvia <span className="font-extrabold text-[#0da72b]">Chat</span>
+            </span>
           </Link>
         )}
         <Button

@@ -117,7 +117,7 @@ export async function POST(req: NextRequest) {
       const resend = new Resend(process.env.RESEND_API_KEY);
       const cancelUrl = `${process.env.NEXT_PUBLIC_APP_URL}/api/dashboard/data-deletion?code=${request.confirmation_code}`;
       await resend.emails.send({
-        from: 'AriesAI <noreply@ariesai.in>',
+        from: 'Fourvia Chat <noreply@ariesai.in>',
         to: email,
         subject: `[Action Required] Your data deletion request — ${GRACE_DAYS}-day grace period`,
         html: `

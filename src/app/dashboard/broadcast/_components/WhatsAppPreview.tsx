@@ -215,7 +215,7 @@ function StatusBar() {
 }
 
 function ChatHeader({ businessName }: { businessName: string }) {
-  const initials = getInitials(businessName || "Aries Business");
+  const initials = getInitials(businessName || "Your Business");
 
   return (
     <div className="flex items-center justify-between gap-1.5 px-3 py-2 shrink-0 bg-[#ffffff] border-b border-slate-100 shadow-sm select-none">

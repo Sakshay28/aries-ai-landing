@@ -425,7 +425,7 @@ export function MicrosoftExcelDashboard() {
                   <div className="p-6 rounded-2xl border border-border bg-card shadow-sm space-y-4">
                     <h3 className="font-semibold text-sm">Default Column Mapping</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
-                      Aries AI automatically mirrors contacts to a structured schema. The following headers will be created and kept in sync:
+                      Fourvia Chat automatically mirrors contacts to a structured schema. The following headers will be created and kept in sync:
                     </p>
                     <div className="space-y-2.5">
                       {CRM_FIELDS.map(f => (

@@ -4,7 +4,7 @@ import { MicrosoftExcelDashboard } from './_components/MicrosoftExcelDashboard';
 import { FeaturePageGate } from '../../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Microsoft Excel Integration | Aries AI',
+  title: 'Microsoft Excel Integration | Fourvia Chat',
   description: 'Manage your real-time CRM workbook synchronization, settings, and sync health.',
 };
 

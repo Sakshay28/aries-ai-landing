@@ -123,7 +123,7 @@ export const VARIABLE_CHIPS: VariableChip[] = [
   { group: 'Booking', name: 'guest_count', display: 'Guest Count', previewValue: '4' },
   { group: 'Booking', name: 'guide_name', display: 'Guide Name', previewValue: 'Ravi Shankar' },
   // Business
-  { group: 'Business', name: 'business_name', display: 'Business Name', previewValue: 'Aries Restaurant' },
+  { group: 'Business', name: 'business_name', display: 'Business Name', previewValue: 'Your Restaurant' },
   { group: 'Business', name: 'business_phone', display: 'Business Phone', previewValue: '+91 22 1234 5678' },
   { group: 'Business', name: 'business_address', display: 'Business Address', previewValue: 'Bandra West, Mumbai' },
   // Order
@@ -137,7 +137,7 @@ export const VARIABLE_CHIPS: VariableChip[] = [
   // Misc
   { group: 'Misc', name: 'amount', display: 'Amount', previewValue: '₹1,200' },
   { group: 'Misc', name: 'discount_percent', display: 'Discount %', previewValue: '20' },
-  { group: 'Misc', name: 'promo_code', display: 'Promo Code', previewValue: 'ARIES20' },
+  { group: 'Misc', name: 'promo_code', display: 'Promo Code', previewValue: 'WELCOME20' },
   { group: 'Misc', name: 'doctor_name', display: 'Doctor Name', previewValue: 'Dr. Mehta' },
   { group: 'Misc', name: 'appointment_date', display: 'Appointment Date', previewValue: 'Monday, 9 Jun' },
 ];

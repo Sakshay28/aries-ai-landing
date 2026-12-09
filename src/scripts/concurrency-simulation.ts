@@ -220,7 +220,7 @@ async function scenario4_concurrentBooking() {
 
 async function main() {
   console.log('═══════════════════════════════════════════════════════');
-  console.log('  AriesAI Concurrency Simulation');
+  console.log('  Fourvia Chat Concurrency Simulation');
   console.log(`  Target: ${WEBHOOK_URL}`);
   console.log(`  PHONE_NUMBER_ID: ${PHONE_NUMBER_ID}`);
   console.log(`  Signature: ${APP_SECRET ? 'enabled' : 'disabled (no META_APP_SECRET)'}`);

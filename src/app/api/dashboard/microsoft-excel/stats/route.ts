@@ -65,7 +65,7 @@ export async function GET(req: NextRequest) {
     }
 
     // 2. Fetch live workbook properties from Microsoft Graph API
-    let spreadsheetName = 'Aries Excel Mirror';
+    let spreadsheetName = 'Fourvia Chat Excel Mirror';
     try {
       const accessToken = decryptToken(cfg.access_token);
       if (accessToken && connectionStatus === 'Connected') {

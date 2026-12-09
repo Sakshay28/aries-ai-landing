@@ -71,7 +71,7 @@ async function runZohoCRM(cfg: IntegrationConfig, event: IntegrationEvent) {
           Mobile: event.lead.phone,
           Email: event.lead.email || '',
           Lead_Source: 'WhatsApp',
-          Description: `Captured via Aries AI on ${new Date().toLocaleDateString()}`,
+          Description: `Captured via Fourvia Chat on ${new Date().toLocaleDateString()}`,
         }],
       }),
     });

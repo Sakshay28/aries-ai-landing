@@ -3,7 +3,7 @@ import { AnalyticsClient } from './_components/AnalyticsClient';
 import { FeaturePageGate } from '../_layout/FeaturePageGate';
 
 export const metadata: Metadata = {
-  title: 'Analytics | Aries AI',
+  title: 'Analytics | Fourvia Chat',
   description: 'Monitor your AI performance and conversation metrics.',
 };
 

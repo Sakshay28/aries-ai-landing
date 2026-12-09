@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { MetaAdsDashboardClient } from './_components/MetaAdsDashboardClient';
 
 export const metadata: Metadata = {
-  title: 'Meta Ads | Aries AI',
+  title: 'Meta Ads | Fourvia Chat',
   description: 'Manage your Meta Click-to-WhatsApp campaigns and track ad performance.',
 };
 

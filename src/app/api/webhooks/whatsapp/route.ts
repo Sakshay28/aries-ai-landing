@@ -240,10 +240,10 @@ export async function POST(req: NextRequest) {
 
   // Defer heavy execution using Next.js after() to return 200 quickly
   after(async () => {
-    // Content approvals on the platform number belong to Aries Command; the
+    // Content approvals on the platform number belong to Fourvia Studio; the
     // ids it claims never reach the bot. Never throws (see ariesCommand.ts).
     const forCommand = await claimForAriesCommand(freshList).catch(() => new Set<string>());
-    // Cover passes are sent from the platform number too: Aries Cover gets their
+    // Cover passes are sent from the platform number too: Fourvia Pass gets their
     // delivery statuses, and claims replies from its own guests. Never throws.
     const forCover = await forwardToAriesCover(freshList, forCommand).catch(() => new Set<string>());
     // Sequential, and each item's failure is isolated — one bad message must
@@ -288,7 +288,7 @@ async function processWebhookAsync(parsed: ParsedMetaMessage, { delayed = false 
   await handleIncomingMessage(parsed, { delayed });
 }
 
-// The Aries AI platform number sends staff alerts for EVERY client and receives
+// The Fourvia Chat platform number sends staff alerts for EVERY client and receives
 // their replies. Identify it so cross-tenant staff replies aren't treated as
 // customer conversations.
 function isPlatformTenant(tenant: { wa_phone_number_id?: string | null; business_name?: string | null }): boolean {
@@ -2296,7 +2296,7 @@ async function handleIncomingMessage(msg: ParsedMetaMessage, { delayed = false }
         //   (a) it shows as an image in the dashboard, and
         //   (b) the unique index on wa_message_id is satisfied by a real per-message ID
         //       (the old hardcoded 'welcome-image-with-caption' string collided globally —
-        //       messages were sent via Meta but silently lost from the AriesAI inbox).
+        //       messages were sent via Meta but silently lost from the Fourvia Chat inbox).
         if (welcomeMediaResult && welcomeMediaType === 'image') {
           welcomeImageSentToMeta = true;
           const realWamid = (welcomeMediaResult as { messageId: string }).messageId || null;

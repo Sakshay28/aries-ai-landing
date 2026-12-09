@@ -173,7 +173,7 @@ export class ShiprocketClient {
     if (!creds.token) throw new Error('ShiprocketClient: missing token');
     this.token = creds.token;
     this.fetchImpl = opts.fetchImpl || fetch;
-    this.userAgent = opts.userAgent || 'AriesAI/1.0 (+https://aries.ai)';
+    this.userAgent = opts.userAgent || 'FourviaChat/1.0 (+https://ariesai.in)';
   }
 
   /** POST /v1/external/auth/login — no token needed yet, so this is static. */

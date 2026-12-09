@@ -1,12 +1,12 @@
 // ═══════════════════════════════════════════════════════════
-// 🎟️ Aries Cover hand-off (cover passes sent from the platform number)
+// 🎟️ Fourvia Pass hand-off (cover passes sent from the platform number)
 // ═══════════════════════════════════════════════════════════
-// Aries Cover (aries-cover.vercel.app) sends guests their cover pass FROM the
-// Aries AI platform number. Meta reports those messages' delivery here, and
+// Fourvia Pass (aries-cover.vercel.app) sends guests their cover pass FROM the
+// Fourvia Chat platform number. Meta reports those messages' delivery here, and
 // guests sometimes reply ("what's my balance?"). We forward:
 //   - every delivery status on the platform number (Cover ignores ids it
 //     didn't send), so its door screen can show Delivered / Read;
-//   - texts and button taps on the platform number that Aries Command didn't
+//   - texts and button taps on the platform number that Fourvia Studio didn't
 //     already claim. Cover claims only messages from its own guests (a pass
 //     sent in the last 24 hours) and answers them with their pass link.
 // Claimed messages skip the bot; everything else is handled as before.
@@ -40,7 +40,7 @@ export function coverCandidates(list: ParsedMetaMessage[], claimedElsewhere: Set
 }
 
 /**
- * Forwards to Aries Cover and returns the message ids Cover claimed (the bot
+ * Forwards to Fourvia Pass and returns the message ids Cover claimed (the bot
  * must skip them). Never throws: if Cover can't be reached, guest texts go to
  * the bot as before and statuses are simply not mirrored.
  */

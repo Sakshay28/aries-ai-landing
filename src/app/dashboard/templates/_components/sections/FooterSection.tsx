@@ -27,7 +27,7 @@ export default function FooterSection({ state, onChange }: Props) {
         value={footer}
         onChange={(e) => onChange({ footer: e.target.value })}
         maxLength={70}
-        placeholder="e.g. Reply STOP to unsubscribe · Powered by Aries"
+        placeholder="e.g. Reply STOP to unsubscribe · Powered by Fourvia Chat"
         className={`w-full bg-background border rounded-xl px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 transition-all ${
           isOver
             ? 'border-red-500 focus:ring-red-500/40'

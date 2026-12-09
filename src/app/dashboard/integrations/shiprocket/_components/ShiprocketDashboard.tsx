@@ -399,7 +399,7 @@ function ConnectedView({ status, busy, defaults, setDefaultsForm, onSaveDefaults
       <section className="rounded-lg border bg-white p-5 space-y-3">
         <h3 className="font-medium text-sm">Webhook — paste into Shiprocket</h3>
         <p className="text-xs text-muted-foreground">
-          In Shiprocket: Settings → API → Configure a webhook with this URL and API key so shipment status updates flow back into Aries AI.
+          In Shiprocket: Settings → API → Configure a webhook with this URL and API key so shipment status updates flow back into Fourvia Chat.
         </p>
         <div className="grid gap-2">
           <div className="flex items-center gap-2">

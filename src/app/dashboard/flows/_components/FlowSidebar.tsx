@@ -130,7 +130,7 @@ export const getDefaultNodeData = (id: string) => {
       title: "{{name}}'s Appointment",
       start: "{{slot_start}}",
       end: "{{slot_end}}",
-      description: "Booked via AriesAI",
+      description: "Booked via Fourvia Chat",
     },
     ai_reply: { label: "AI Reply" },
     wait_for_reply: { label: "Wait for Reply", timeoutHours: 24 },

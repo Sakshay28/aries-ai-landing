@@ -19,7 +19,7 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("ui-server")
 
-app = FastAPI(title="Aries AI Voice Agent Server", version="1.0.0")
+app = FastAPI(title="Fourvia Chat Voice Agent Server", version="1.0.0")
 
 # Allow calls from Next.js (localhost:3000 in dev, production domain in prod)
 ALLOWED_ORIGINS = os.getenv("VOICE_SERVER_CORS_ORIGINS", "http://localhost:3000").split(",")

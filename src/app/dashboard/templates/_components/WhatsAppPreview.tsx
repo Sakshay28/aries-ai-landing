@@ -40,7 +40,7 @@ export function highlightPreviewText(
   });
 }
 
-const BUSINESS_NAME = 'Aries Concierge';
+const BUSINESS_NAME = 'Fourvia Concierge';
 
 export default function WhatsAppPreview({ state }: Props) {
   const {

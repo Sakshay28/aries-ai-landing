@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════
-// 🧪 AriesAI Post-Fix Audit Script
+// 🧪 Fourvia Chat Post-Fix Audit Script
 // ═══════════════════════════════════════════════════════════
 // Programmatic simulation of all 8 audit tests required
 // by the post-fix validation request. Runs entirely in-memory
@@ -253,7 +253,7 @@ async function runAudit() {
   log('  Step 2: Switching to SaaS…');
   db.tenants.set(tenantId, {
     id: tenantId,
-    business_name: 'Aries AI SaaS',
+    business_name: 'Fourvia Chat SaaS',
     business_type: 'saas',
     bot_name: 'Aries Assistant',
   });
@@ -261,7 +261,7 @@ async function runAudit() {
   
   tenantConfig = await getTenantById(tenantId);
   log(`  Step 2: Loaded updated tenant name: "${tenantConfig?.business_name}"`);
-  if (tenantConfig?.business_name !== 'Aries AI SaaS') throw new Error('Test 1 Step 2 failed');
+  if (tenantConfig?.business_name !== 'Fourvia Chat SaaS') throw new Error('Test 1 Step 2 failed');
   if (redisStore.has(`tenant_cache:id:${tenantId}`) && redisStore.get(`tenant_cache:id:${tenantId}`)?.value.includes('Clock Tower')) {
     throw new Error('Test 1 Step 2 Cache leakage!');
   }
@@ -331,11 +331,11 @@ async function runAudit() {
     id: docId,
     tenant_id: tenantId,
     filename: 'SaasFAQ.txt',
-    content_text: 'Aries AI offers pricing at $29 per month.',
+    content_text: 'Fourvia Chat offers pricing at $29 per month.',
   });
 
   // Mock cached RAG query
-  redisStore.set(`rag:${tenantId}:pricing`, { value: JSON.stringify([{ filename: 'SaasFAQ.txt', content_text: 'Aries AI offers pricing at $29 per month.' }]) });
+  redisStore.set(`rag:${tenantId}:pricing`, { value: JSON.stringify([{ filename: 'SaasFAQ.txt', content_text: 'Fourvia Chat offers pricing at $29 per month.' }]) });
   log(`  Created RAG cache entry: ${redisStore.has(`rag:${tenantId}:pricing`)}`);
 
   // Delete knowledge doc
@@ -358,7 +358,7 @@ async function runAudit() {
   const tenantC = 'tenant-C';
 
   db.tenants.set(tenantA, { id: tenantA, business_name: 'Clock Tower Restaurant' });
-  db.tenants.set(tenantB, { id: tenantB, business_name: 'Aries AI' });
+  db.tenants.set(tenantB, { id: tenantB, business_name: 'Fourvia Chat' });
   db.tenants.set(tenantC, { id: tenantC, business_name: 'Aries Dental' });
 
   // Load them to cache
@@ -473,7 +473,7 @@ async function runAudit() {
   // Switch settings
   db.tenants.set(tenantId, {
     id: tenantId,
-    business_name: 'Aries AI SaaS',
+    business_name: 'Fourvia Chat SaaS',
     wa_phone_number_id: 'wa-phone-1',
     is_active: true,
   });
@@ -481,7 +481,7 @@ async function runAudit() {
 
   webhookTenant = await getTenantByPhoneNumberId('wa-phone-1');
   log(`  Webhook lookup after settings publish: "${webhookTenant?.business_name}"`);
-  if (webhookTenant?.business_name !== 'Aries AI SaaS') {
+  if (webhookTenant?.business_name !== 'Fourvia Chat SaaS') {
     throw new Error('Test 8 failed: Webhook cache stayed stale!');
   }
   log('✅ TEST 8 PASSED: Production webhook path shares the exact same invalidation guarantees.');

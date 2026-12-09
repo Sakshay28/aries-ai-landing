@@ -172,13 +172,13 @@ export async function POST(req: NextRequest) {
         const { Resend } = await import('resend');
         const resend = new Resend(process.env.RESEND_API_KEY);
         await resend.emails.send({
-          from: 'AriesAI <noreply@ariesai.in>',
+          from: 'Fourvia Chat <noreply@ariesai.in>',
           to: email,
-          subject: 'Verify your AriesAI account',
+          subject: 'Verify your Fourvia Chat account',
           html: `
             <div style="font-family:Inter,sans-serif;max-width:560px;margin:0 auto;padding:32px;background:#fff">
-              <img src="https://ariesai.in/logo.png" alt="AriesAI" style="height:36px;margin-bottom:24px" />
-              <h2 style="font-size:22px;font-weight:700;color:#111;margin-bottom:8px">Welcome to AriesAI, ${fullName}!</h2>
+              <img src="https://ariesai.in/logo.png" alt="Fourvia Chat" style="height:36px;margin-bottom:24px" />
+              <h2 style="font-size:22px;font-weight:700;color:#111;margin-bottom:8px">Welcome to Fourvia Chat, ${fullName}!</h2>
               <p style="color:#555;font-size:15px;line-height:1.6;margin-bottom:24px">
                 Your account for <strong>${businessName}</strong> is almost ready.
                 Click the button below to verify your email address and get started.
@@ -187,7 +187,7 @@ export async function POST(req: NextRequest) {
                 Verify Email →
               </a>
               <p style="color:#888;font-size:13px;margin-top:16px">
-                This link expires in 24 hours. If you didn't sign up for AriesAI, ignore this email.
+                This link expires in 24 hours. If you didn't sign up for Fourvia Chat, ignore this email.
               </p>
             </div>
           `,

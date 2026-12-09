@@ -9,7 +9,7 @@ export default function LazyMojoBillPage() {
   const [invoiceDate, setInvoiceDate] = useState("August 5, 2026");
 
   // Billed By Details
-  const [sellerName, setSellerName] = useState("Aries AI");
+  const [sellerName, setSellerName] = useState("Fourvia AI Technologies LLP");
   const [sellerAddress, setSellerAddress] = useState(
     "Office Address: 3-CHHA, SECTOR-3 JAWAHAR NAGAR, JAIPUR"
   );
@@ -21,7 +21,7 @@ export default function LazyMojoBillPage() {
   );
 
   // Invoice Item
-  const [itemTitle, setItemTitle] = useState("Aries AI Platform Subscription");
+  const [itemTitle, setItemTitle] = useState("Fourvia Chat Platform Subscription");
   const [itemSubtitle, setItemSubtitle] = useState(
     "AI Automation & WhatsApp Services (August 2026)"
   );
@@ -39,14 +39,14 @@ export default function LazyMojoBillPage() {
           <div className="w-6 h-6 relative">
             <Image
               src="/favicon.png"
-              alt="Aries AI Logo"
+              alt="Fourvia Chat Logo"
               width={24}
               height={24}
               className="object-contain"
             />
           </div>
           <span className="font-semibold text-sm text-slate-900">
-            Aries AI — Payment Receipt (Cafe LazyMojo)
+            Fourvia AI Technologies LLP — Payment Receipt (Cafe LazyMojo)
           </span>
         </div>
         <div className="flex items-center space-x-3">
@@ -74,7 +74,7 @@ export default function LazyMojoBillPage() {
             <div className="flex items-center space-x-2.5">
               <img
                 src="/favicon.png"
-                alt="Aries AI Logo"
+                alt="Fourvia Chat Logo"
                 className="w-9 h-9 object-contain"
               />
               <h1 className="text-2xl font-bold text-slate-900 tracking-tight">

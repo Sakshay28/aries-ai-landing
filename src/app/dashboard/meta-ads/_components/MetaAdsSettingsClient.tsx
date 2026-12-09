@@ -276,7 +276,7 @@ export function MetaAdsSettingsClient() {
             </div>
             <h2 className="text-xl font-bold text-foreground">Connect Meta Ads</h2>
             <p className="mt-2 text-sm text-muted-foreground max-w-md mx-auto">
-              Connect your Facebook account to create Click-to-WhatsApp campaigns, track leads from ads, and automatically engage every lead with Aries AI.
+              Connect your Facebook account to create Click-to-WhatsApp campaigns, track leads from ads, and automatically engage every lead with Fourvia Chat.
             </p>
             <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
               <button
@@ -300,7 +300,7 @@ export function MetaAdsSettingsClient() {
               {[
                 ["Click-to-WhatsApp Ads", "Drive WhatsApp conversations from Facebook & Instagram"],
                 ["Lead Attribution", "Track every ad click through to booking"],
-                ["AI Auto-Engagement", "Aries AI responds instantly to every ad lead"],
+                ["AI Auto-Engagement", "Fourvia Chat responds instantly to every ad lead"],
                 ["ROI Analytics", "Measure cost per lead, booking, and ROAS"],
               ].map(([t, d]) => (
                 <div key={t} className="rounded-xl border border-border/60 bg-card p-3">

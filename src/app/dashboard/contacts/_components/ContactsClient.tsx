@@ -858,7 +858,7 @@ export function ContactsClient() {
                                 : 'bg-indigo-50/50 dark:bg-indigo-500/10 border-indigo-100/50 dark:border-indigo-500/20 text-foreground self-end rounded-tr-none'
                             }`}
                           >
-                            <span className="text-[10px] text-muted-foreground/60 mb-0.5">{msg.sender === 'user' ? 'Customer' : 'Aries AI'}</span>
+                            <span className="text-[10px] text-muted-foreground/60 mb-0.5">{msg.sender === 'user' ? 'Customer' : 'Fourvia Chat'}</span>
                             <p className="leading-relaxed">{msg.content}</p>
                             <span className="text-[9px] text-muted-foreground/40 text-right mt-1">{msg.time}</span>
                           </div>

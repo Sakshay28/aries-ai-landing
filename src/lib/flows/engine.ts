@@ -1767,7 +1767,7 @@ async function executeNode(
   // ── Send Email — via Resend ──────────────────────────────
   if (type === 'send_email') {
     const to      = interpolate((node.data?.to      as string) || (ctx.variables.email as string) || '', ctx);
-    const subject = interpolate((node.data?.subject as string) || 'Message from AriesAI', ctx);
+    const subject = interpolate((node.data?.subject as string) || 'Message from Fourvia Chat', ctx);
     const body    = interpolate((node.data?.body    as string) || '', ctx);
 
     if (ctx.dryRun) {
@@ -1783,7 +1783,7 @@ async function executeNode(
     // Get sender name from tenant
     const { data: tenantRow } = await supabaseAdmin
       .from('tenants').select('business_name').eq('id', ctx.tenantId).single();
-    const fromName = (tenantRow?.business_name as string) || 'AriesAI';
+    const fromName = (tenantRow?.business_name as string) || 'Fourvia Chat';
 
     const ok = await sendFlowEmail(to, subject, body || subject, fromName);
     return { nextId: getNextNode(node.id, ok ? 'success' : 'error', edges) };
