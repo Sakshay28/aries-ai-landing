@@ -29,7 +29,7 @@ const isUrlValid = !isPlaceholder(supabaseUrl);
 const isAnonValid = !isPlaceholder(supabaseAnonKey);
 const isServiceValid = !isPlaceholder(serviceRoleKey);
 
-console.log('\n━━━━━━ Aries AI Auth Pipeline Audit ━━━━━━');
+console.log('\n━━━━━━ Fourvia Chat Auth Pipeline Audit ━━━━━━');
 console.log(`${isUrlValid ? '✅' : '❌'} Supabase URL loaded`);
 console.log(`${isAnonValid ? '✅' : '❌'} Anon key loaded`);
 console.log(`${isServiceValid ? '✅' : '❌'} Service role key loaded`);
